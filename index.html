@@ -1,0 +1,121 @@
+<!--
+  RAW ZONE – The Creative Hub
+  index.html – page structure only. Content comes from js/data.js, behaviour from js/main.js,
+  styles from scss/main.scss (compiled to css/main.css).
+
+  PAGE MAP
+    #home      Hero, How it works, Brands, Work, Founder, Enquiry
+    #graphics  #shots  #moments  #studio  #digital  #mart   Brand pages (built by js/main.js)
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="RAW ZONE – A Creative Hub. Brand identity, photography, weddings, social media management, web development and creative gifts in Sri Lanka.">
+<title>RAW ZONE – The Creative Hub</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+<!-- Scroll progress bar and cursor glow (decorative, animated by js/main.js) -->
+<div class="prog" id="prog"></div><div class="cur" id="cur"></div>
+
+<!-- ===== NAVIGATION: floating glass bar, becomes a drop-down menu on mobile ===== -->
+<header class="hd" id="hd"><div class="bar">
+<a href="#home" aria-label="RAW ZONE home"><img src="assets/logo-light.png" alt="RAW ZONE – The Creative Hub"></a>
+<nav id="nav"><a href="#brands">Brands</a><a href="#process">Process</a><a href="#work">Work</a><a href="#founder">Founder</a><a class="btn sm" href="#enquire">Enquire</a></nav>
+<button class="burger" id="burger" aria-label="Menu" aria-expanded="false">☰</button>
+</div></header>
+
+<!-- ===== MAIN CONTENT: one visible "view" at a time, switched by the URL hash ===== -->
+<main>
+<!-- ===== HOME VIEW ===== -->
+<div class="view on" id="home">
+<!-- 1. HERO: rotating service words, 3D logo, animated spheres, counters -->
+<section class="hero"><div class="slides" id="slides"></div><div class="hero-glow" id="glow"></div>
+<div class="balls" aria-hidden="true"><i class="b r b1" data-s="-.45"></i><i class="b g b2" data-s=".3"></i><i class="b d b3" data-s="-.25"></i><i class="b p far b4" data-s=".55"></i><i class="b d far b5" data-s="-.6"></i><i class="b g b6" data-s=".4"></i><i class="b r far b7" data-s="-.7"></i></div>
+<div class="w"><div class="hg"><div>
+<p class="kick" data-h>RAW ZONE — A Creative Hub</p>
+<h1><span class="ln"><span>We create</span></span><span class="ln rot"><span class="wds"><b>Brands</b><b>Portraits</b><b>Weddings</b><b>Campaigns</b><b>Websites</b><b>Gifts</b><b>Brands</b></span></span></h1>
+<p class="lead" data-h>One creative studio for brand identity, photography, weddings, social media, web and gifts, crafted with precision for people and brands that want to be remembered.</p>
+<div class="cta" data-h><a class="btn" href="#brands">Explore the brands</a><button class="btn ghost" data-m="General enquiry">Book on WhatsApp</button></div></div>
+<div class="mark" id="mark" data-h><div class="mk"><i class="orb"></i><img src="assets/logo-light.png" alt="RAW ZONE logo"></div></div></div>
+<div class="meta" data-h><div><b data-count="7" data-s="+">0</b><span>years of graphic design experience</span></div><div><b data-count="6">0</b><span>creative brands, one studio</span></div><div><b data-count="46">0</b><span>ready-made photography packages</span></div></div>
+</div></section>
+
+<!-- 2. HOW IT WORKS: white information page with shadows (contrast with the dark site) -->
+<section class="light" id="process"><div class="w">
+<p class="tag" data-r>How it works</p><h2 class="title" data-r>From Idea to <em>Delivery</em></h2>
+<p class="lead" data-r>A simple, transparent creative process, from your first message to the final file in your hands.</p>
+<div class="ls" id="ls"><div class="lfill"></div>
+<div class="li" data-r><i>1</i><h3>Enquire</h3><p>Choose a brand and a package, then send your details on WhatsApp. We reply quickly.</p></div>
+<div class="li" data-r><i>2</i><h3>Plan</h3><p>We agree the date, location, concept and every detail before we start.</p></div>
+<div class="li" data-r><i>3</i><h3>Create</h3><p>We shoot, design, build or manage your project with precision and care.</p></div>
+<div class="li" data-r><i>4</i><h3>Refine</h3><p>Every piece is colour graded, retouched and polished, with revisions where agreed.</p></div>
+<div class="li" data-r><i>5</i><h3>Deliver</h3><p>Receive your files online, plus prints, frames and albums if you choose them.</p></div></div>
+<div class="i3">
+<div data-r><h3>Tailored to you</h3><p>Every package can be customised to your schedule, guest count and print options.</p></div>
+<div data-r><h3>Delivered on time</h3><p>Graduation and batch photos arrive in 4–5 days. Wedding sneak peeks arrive within 5 days.</p></div>
+<div data-r><h3>Secure your date</h3><p>A LKR 5,000 non-refundable advance confirms a wedding date, with free date changes on 30 days’ notice.</p></div></div>
+</div></section>
+
+<!-- 3. BRANDS: six interactive cards linking to the brand pages -->
+<section class="sec" id="brands"><div class="w"><p class="tag" data-r>01 — Brands</p><h2 class="title" data-r>Choose Your <em>Zone</em></h2><p class="lead" data-r>Six specialist brands under one roof. Select one to explore its services, prices and work.</p>
+<div class="cats">
+<a class="cat" data-r href="#graphics"><span class="n">01</span><span class="go">→</span><h3>RAW GRAPHICS</h3><b>Identity, Designed.</b><p>Logos, brand identities, posters, brochures and digital design, plus web, POS and apps.</p></a>
+<a class="cat" data-r href="#shots"><span class="n">02</span><span class="go">→</span><h3>RAW SHOTS</h3><b>Milestones, Captured.</b><p>Graduation and batch photography for individuals, couples, groups and whole batches.</p></a>
+<a class="cat" data-r href="#moments"><span class="n">03</span><span class="go">→</span><h3>RAW MOMENTS</h3><b>Every Moment, Timeless.</b><p>Preshoots, engagements, homecomings and complete wedding collections.</p></a>
+<a class="cat" data-r href="#studio"><span class="n">04</span><span class="go">→</span><h3>RAW STUDIO PRO</h3><b>Content That Commands Attention.</b><p>Six monthly social media management plans that grow your brand.</p></a>
+<a class="cat" data-r href="#digital"><span class="n">05</span><span class="go">→</span><h3>RAW DIGITAL</h3><b>Built for the Web.</b><p>Business websites, e-commerce, POS systems and mobile apps built for performance.</p></a>
+<a class="cat" data-r href="#mart"><span class="n">06</span><span class="go">→</span><h3>RAW MART</h3><b>Gifts With Personality.</b><p>Personalised gifts and curated collections for every special occasion.</p></a>
+</div></div></section>
+
+<!-- 4. PORTFOLIO: editorial gallery (images set in js/data.js: GALLERY) -->
+<section class="sec" id="work"><div class="w"><p class="tag" data-r>02 — Portfolio</p><h2 class="title" data-r>Work That <em>Speaks</em></h2><p class="lead" data-r>A curated selection of graduation, wedding, design and web projects.</p>
+<div class="ed" id="ed"></div></div></section>
+
+<!-- 5. FOUNDER: biography, roles and social links -->
+<section class="sec" id="founder"><div class="w fd">
+<div class="pt panel" id="pt" data-r>Founder portrait</div>
+<div><p class="tag" data-r>03 — Founder</p><h2 data-r>Kanchuka Chamod Amarasinghe</h2><p class="role" data-r>Graphic designer · Photographer · Founder of RAW ZONE</p>
+<p data-r>A graphic designer with seven years of experience, currently pursuing a BSE (Honors) degree in Software Engineering at The Open University of Sri Lanka. With a Mathematics background at A/L and a growing focus on front-end development, Kanchuka combines graphic design with web development.</p>
+<p data-r>His work spans projects across Sri Lanka and clients around the world. He is keen to collaborate with motion designers and front-end developers, with the ambition of becoming one of the best graphic, motion and UI designers.</p>
+<ul class="facts" data-r><li><span>Education</span><span>BSE (Honors) Software Engineering, OUSL</span></li><li><span>Served as</span><span>President, CAPTURRA – Photographic Society of OUSL</span></li><li><span>Served as</span><span>Junior Treasurer, SEDS OUSL Student Chapter</span></li><li><span>Clients</span><span>Sri Lanka and worldwide</span></li></ul>
+<div class="chips" data-r><span>Graphic design</span><span>Brand identity</span><span>Photography</span><span>Video</span><span>Digital marketing</span><span>Web development</span></div>
+<div class="socs" id="fdsoc" data-r></div></div></div></section>
+
+<!-- 6. ENQUIRY: adaptive form; the #dyn fields change with the chosen service (js/main.js) -->
+<section class="sec" id="enquire"><div class="w enq"><div><p class="tag" data-r>04 — Enquiry</p><h2 class="title" data-r>Let’s Create Something <em>Raw.</em></h2><p class="lead" data-r>Choose a service and the form adapts. Your details open in WhatsApp, ready to send.</p>
+<div class="info" data-r><a href="tel:+94764726963">+94 76 472 6963</a><a href="tel:+94704276687">+94 70 427 6687</a><a href="mailto:info.mrraw@gmail.com">info.mrraw@gmail.com</a><a href="mailto:chamodkanchuka826@gmail.com">chamodkanchuka826@gmail.com</a></div></div>
+<form id="f" data-r>
+<div class="row"><label>Name<input name="name" data-l="Name" required autocomplete="name"></label><label>Phone or WhatsApp<input name="phone" data-l="Phone" required inputmode="tel" autocomplete="tel"></label></div>
+<div class="row"><label>Service<select name="svc" id="svc" data-l="Service"></select></label><label>Preferred date<input type="date" name="date" data-l="Date"></label></div>
+<div id="dyn" class="dyn"></div>
+<label>Details<textarea name="msg" data-l="Details" rows="3"></textarea></label><button class="btn" type="submit">Send enquiry on WhatsApp</button></form></div></section>
+</div>
+
+<!-- ===== BRAND PAGES: empty containers, filled by js/main.js from js/data.js ===== -->
+<div class="view" id="graphics"></div><div class="view" id="shots"></div><div class="view" id="moments"></div><div class="view" id="studio"></div><div class="view" id="digital"></div><div class="view" id="mart"></div>
+</main>
+
+<!-- ===== FOOTER: gradient wordmark, glass link panel, social icons ===== -->
+<footer><svg class="fwave" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 70 C 200 10, 400 120, 600 65 S 1000 10, 1200 70"/><path class="w2" d="M0 85 C 220 30, 420 130, 650 80 S 1020 25, 1200 90"/></svg><p class="big" id="big" aria-hidden="true"><svg id="bigt" viewBox="0 0 720 190" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="fg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2f2f4"/><stop offset=".6" stop-color="#9d9da4"/><stop offset="1" stop-color="#46464c"/></linearGradient></defs><text x="360" y="150" text-anchor="middle" textLength="700" lengthAdjust="spacingAndGlyphs" font-size="150" font-weight="800" fill="url(#fg)" stroke="rgba(255,255,255,.3)" stroke-width="4" stroke-linejoin="round" paint-order="stroke">RAW ZONE</text></svg></p><div class="w">
+<div class="cols fglass"><div><img src="assets/logo-light.png" alt="RAW ZONE"><p>Let’s capture your memories in the best way.</p><div class="socs" id="fsoc"></div></div>
+<div><h4>Studio</h4><a href="#brands">Brands</a><a href="#process">Process</a><a href="#work">Work</a><a href="#founder">Founder</a><a href="#enquire">Enquire</a></div>
+<div><h4>Brands</h4><a href="#graphics">RAW GRAPHICS</a><a href="#shots">RAW SHOTS</a><a href="#moments">RAW MOMENTS</a><a href="#studio">RAW STUDIO PRO</a><a href="#digital">RAW DIGITAL</a><a href="#mart">RAW MART</a></div>
+<div><h4>Facebook pages</h4><div id="fbl"></div></div></div>
+<div class="copy">© 2026 RAW ZONE – A Creative Hub · +94 76 472 6963 · +94 70 427 6687 · info.mrraw@gmail.com</div></div></footer>
+<a class="wa" id="wa" href="#enquire">WhatsApp</a>
+<div class="lb" id="lb" role="dialog" aria-label="Photo viewer"></div>
+
+<!-- Libraries (CDN): GSAP + ScrollTrigger for scroll animation, Motion for springy buttons.
+     The site still works without them, only the animations are skipped. -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/motion@11.18.2/dist/motion.js"></script>
+<!-- Site content, then behaviour -->
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
